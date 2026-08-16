@@ -1,0 +1,42 @@
+{
+  "src/ColeccionPesona.java": {
+    "mtime": 1785027450.21706,
+    "ast_hash": "300f29c26b5e131e4f7cf6a984e51c9a",
+    "semantic_hash": "300f29c26b5e131e4f7cf6a984e51c9a"
+  },
+  "src/Estudiante.java": {
+    "mtime": 1784943135.03005,
+    "ast_hash": "2236ba2c92a092e896f0f42f515d35d2",
+    "semantic_hash": "2236ba2c92a092e896f0f42f515d35d2"
+  },
+  "src/EstudianteAsistente.java": {
+    "mtime": 1784943223.4737465,
+    "ast_hash": "a402797835ac8fc0bec0307e6063ed4c",
+    "semantic_hash": "a402797835ac8fc0bec0307e6063ed4c"
+  },
+  "src/Main.java": {
+    "mtime": 1785001147.9125066,
+    "ast_hash": "cc243ec0a80ee65c25d89130901bfd0c",
+    "semantic_hash": "cc243ec0a80ee65c25d89130901bfd0c"
+  },
+  "src/Persona.java": {
+    "mtime": 1784942862.393941,
+    "ast_hash": "84b95e836650cb616792029b0189e637",
+    "semantic_hash": "84b95e836650cb616792029b0189e637"
+  },
+  "src/Swing/Ventana.java": {
+    "mtime": 1785025858.2166953,
+    "ast_hash": "19b380a75e4fbdcb113846ec4a10ff82",
+    "semantic_hash": "19b380a75e4fbdcb113846ec4a10ff82"
+  },
+  "src/Swing/VentanaClass.java": {
+    "mtime": 1785025927.9636753,
+    "ast_hash": "26d5f6cdd51f03156039b9213df6c59e",
+    "semantic_hash": "26d5f6cdd51f03156039b9213df6c59e"
+  },
+  "src/Trabajador.java": {
+    "mtime": 1784942409.7269795,
+    "ast_hash": "205bd238e80c979b5cadc9ef48386983",
+    "semantic_hash": "205bd238e80c979b5cadc9ef48386983"
+  }
+}
